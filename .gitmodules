@@ -10,7 +10,7 @@
 	url = https://github.com/cran/hdbinseg
 [submodule "mosum"]
 	path = mosum
-	url = https://github.com/cran/mosum
+	url = https://github.com/haeran-cho/mosum
 [submodule "tilting"]
 	path = tilting
 	url = https://github.com/cran/tilting
